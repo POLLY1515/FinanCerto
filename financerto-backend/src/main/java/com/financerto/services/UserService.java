@@ -19,10 +19,11 @@ public class UserService {
 	private final UserMapper userMapper;
 
 	public UserResponseDto register(UserRequestDto dto) {
-		User user = userMapper.toEntity(dto);
 		if (userRepository.existsByEmail(dto.email())) {
 			throw new EmailAlreadyExistsException("Este e-mail já esta cadastrado!");
 		}
+			User user = userMapper.toEntity(dto);
+
 		User userSalvo = userRepository.save(user);
 		return userMapper.toResponseDto(userSalvo);
 
