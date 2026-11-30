@@ -4,7 +4,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.financerto.SaudeResponse;
+import com.financerto.dto.response.SaudeResponse;
 
 @RestController
 @RequestMapping("/api/saude")

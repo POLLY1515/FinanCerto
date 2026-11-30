@@ -1,4 +1,4 @@
-package com.financerto;
+package com.financerto.dto.response;
 
 public record SaudeResponse( 
 	String status,

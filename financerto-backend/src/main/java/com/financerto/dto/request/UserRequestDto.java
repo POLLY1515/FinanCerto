@@ -1,4 +1,4 @@
-package com.financerto.dto;
+package com.financerto.dto.request;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
